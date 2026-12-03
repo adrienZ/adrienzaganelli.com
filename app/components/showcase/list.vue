@@ -120,13 +120,10 @@ function trackProjectClick(projectName: string) {
 }
 </script>
 
-<style lang="scss" scoped>
-.c-list__item {
-	&.active &__index,
-	&.active &__index {
-		-webkit-text-stroke-color: transparent;
-		@apply bg-pimper;
-	}
+<style scoped>
+.c-list__item.active .c-list__item__index {
+	-webkit-text-stroke-color: transparent;
+	@apply bg-pimper;
 }
 
 .c-list__item__index {

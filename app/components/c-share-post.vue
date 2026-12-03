@@ -13,7 +13,7 @@
 				</a>
 			</ClientOnly>
 			<a
-				class="facebook text-center sm:text-left block sm:inline-block bg-gray-500 text-white font-bold py-2 px-4 rounded"
+				class="share-btn facebook text-center sm:text-left block sm:inline-block bg-gray-500 text-white font-bold py-2 px-4 rounded"
 				:class="{ 'sm:ml-4 mt-2 sm:mt-0': true }"
 				@click.prevent="openModal(facebookShareUrl)"
 				:href="facebookShareUrl"
@@ -25,7 +25,7 @@
 				</svg>
 			</a>
 			<a
-				class="twitter text-center sm:text-left block sm:inline-block sm:ml-4 mt-2 sm:mt-0 bg-gray-500 text-white font-bold py-2 px-4 rounded"
+				class="share-btn twitter text-center sm:text-left block sm:inline-block sm:ml-4 mt-2 sm:mt-0 bg-gray-500 text-white font-bold py-2 px-4 rounded"
 				@click.prevent="openModal(TwitterShareUrl)"
 				:href="TwitterShareUrl"
 				target="_blank"
@@ -36,7 +36,7 @@
 				</svg>
 			</a>
 			<a
-				class="linkedin text-center sm:text-left block sm:inline-block sm:ml-4 mt-2 sm:mt-0 bg-gray-500 text-white font-bold py-2 px-4 rounded"
+				class="share-btn linkedin text-center sm:text-left block sm:inline-block sm:ml-4 mt-2 sm:mt-0 bg-gray-500 text-white font-bold py-2 px-4 rounded"
 				@click.prevent="openModal(LinkedinShareUrl)"
 				:href="LinkedinShareUrl"
 				target="_blank"
@@ -116,30 +116,37 @@ const LinkedinShareUrl = computed(() => {
 });
 </script>
 
-<style lang="scss" scoped>
+<style scoped>
 .title {
 	margin-bottom: 0;
 }
 
+.share-btn {
+	background-color: hsl(var(--hue) var(--saturation) var(--lightness));
+}
+
+.share-btn:hover,
+.share-btn:focus {
+	background-color: hsl(
+		var(--hue) var(--saturation) calc(var(--lightness) - 10%)
+	);
+}
+
 .facebook {
-	background-color: hsl(214 100% 59%);
-	&:hover,
-	&:focus {
-		background-color: hsl(214 100% 49%);
-	}
+	--hue: 214;
+	--saturation: 100%;
+	--lightness: 59%;
 }
+
 .twitter {
-	background-color: hsl(203 89% 53%);
-	&:hover,
-	&:focus {
-		background-color: hsl(203 89% 43%);
-	}
+	--hue: 203;
+	--saturation: 89%;
+	--lightness: 53%;
 }
+
 .linkedin {
-	background-color: hsl(201 100% 36%);
-	&:hover,
-	&:focus {
-		background-color: hsl(201 100% 26%);
-	}
+	--hue: 201;
+	--saturation: 100%;
+	--lightness: 36%;
 }
 </style>

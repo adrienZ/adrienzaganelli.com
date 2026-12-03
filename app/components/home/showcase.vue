@@ -220,13 +220,15 @@ function trackProjectClick(projectName: string) {
 }
 </script>
 
-<style lang="scss" scoped>
+<style scoped>
 .c-showcase__media {
 	max-width: 720px;
 	width: 100%;
 	backface-visibility: hidden;
+}
 
-	@screen md {
+@screen md {
+	.c-showcase__media {
 		will-change: transform;
 		backface-visibility: hidden;
 		width: 55%;

@@ -107,11 +107,9 @@ function close() {
 }
 </style>
 
-<style lang="scss">
-.content-image,
-.content-video {
-	&:hover {
-		cursor: zoom-in;
-	}
+<style>
+.content-image:hover,
+.content-video:hover {
+	cursor: zoom-in;
 }
 </style>

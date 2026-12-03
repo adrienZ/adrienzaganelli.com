@@ -1,7 +1,12 @@
 <template>
 	<div class="c-card h-full flex flex-col text-sm">
-		<div class="ratio">
-			<NuxtLink :to="postUrl" v-if="post.image" @click.prevent="handleClick">
+		<div class="relative aspect-video w-full">
+			<NuxtLink
+				class="absolute inset-0 size-full object-cover"
+				:to="postUrl"
+				v-if="post.image"
+				@click.prevent="handleClick"
+			>
 				<span class="sr-only">{{ post.title }}</span>
 				<NuxtImg
 					class="shadow-md"
@@ -66,22 +71,6 @@ function handleClick() {
 	active.value = props.post.path;
 }
 </script>
-
-<style lang="scss" scoped>
-.ratio {
-	position: relative;
-	padding-top: 56.25%; /* 16:9 Aspect Ratio (divide 3 by 4 = 0.75) */
-	width: 100%;
-	> * {
-		position: absolute;
-		width: 100%;
-		height: 100%;
-		top: 0;
-		left: 0;
-		object-fit: cover;
-	}
-}
-</style>
 
 <style scoped>
 img.active {
