@@ -1,0 +1,3 @@
+shamefullyHoist: true
+strictPeerDependencies: false
+engineStrict: true
