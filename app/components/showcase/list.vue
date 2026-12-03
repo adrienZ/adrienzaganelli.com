@@ -88,7 +88,9 @@ function update(e: Event, project: Project, index: number) {
 	timer = useTimer(120, () => {
 		emit("update", [project, index]);
 		state.currentProjectUrl = project.path;
-		AnalyticsService.trackEvent("showcase project selection", project.title);
+		AnalyticsService.trackEvent("showcase project selection", {
+			projectName: project.title,
+		});
 	});
 }
 

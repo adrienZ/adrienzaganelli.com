@@ -18,19 +18,16 @@ interface IAnalyticsEvents {
 		projectName: string;
 		isVisual: boolean;
 	};
-	"showcase project selection": string;
+	"Rich link clicked": {
+		href: string;
+		fromCard: boolean;
+	};
+	"showcase project selection": {
+		projectName: string;
+	};
 	"toogle dark mode": undefined;
 	"rss feed clicked": undefined;
 	[key: `homepage contact:${string}`]: undefined;
-}
-
-function isNuxt() {
-	try {
-		useNuxtApp();
-		return true;
-	} catch {
-		console.log("warn no vue instance, skip tracking");
-	}
 }
 
 // eslint-disable-next-line @typescript-eslint/no-extraneous-class
@@ -44,8 +41,13 @@ export class AnalyticsService {
 			? [undefined?]
 			: [IAnalyticsEvents[EventName]]
 	): void {
-		if (isNuxt()) {
-			umTrackEvent(eventName, eventProperties[0]);
+		if (import.meta.server) {
+			return;
 		}
+
+		// window.umami is typed by @nuxt/scripts, but it stays undefined
+		// until the tracker from app/plugins/umami.ts loads, or forever if it is blocked
+		const umami: Window["umami"] | undefined = window.umami;
+		umami?.track(eventName, eventProperties[0] ?? {});
 	}
 }
