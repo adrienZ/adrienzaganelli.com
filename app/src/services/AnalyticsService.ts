@@ -5,6 +5,9 @@ interface IAnalyticsEvents {
 	"project live url click": {
 		projectName: string;
 	};
+	"main menu click": {
+		label: string;
+	};
 	"homepage link click": {
 		url: string;
 	};

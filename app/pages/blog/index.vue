@@ -18,7 +18,7 @@
 		<aside v-if="false" class="bg-surface p-4 rounded">
 			<NuxtLink
 				class="inline-block bg-black text-surface px-3 py-1 rounded-sm font-semibold text mt-2"
-				to="/tech-gems?utm_medium=blog-index"
+				to="/tech-gems"
 			>
 				Tech gems 👁️ &rarr;
 			</NuxtLink>

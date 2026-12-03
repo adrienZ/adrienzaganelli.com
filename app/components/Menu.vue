@@ -5,7 +5,11 @@
 				<nav class="font-bold">
 					<ul class="flex gap-4 text-xl items-center">
 						<li v-for="link in inlineLinks" :key="link.to">
-							<NuxtLink :to="link.to" activeClass="text-pimper">
+							<NuxtLink
+								:to="link.to"
+								activeClass="text-pimper"
+								@click="trackMenuClick(link.label)"
+							>
 								{{ link.label }}
 							</NuxtLink>
 						</li>
@@ -30,7 +34,11 @@
 								class="menu-more p-4 flex-col gap-3 whitespace-nowrap rounded-md bg-surface text-black shadow-lg"
 							>
 								<li v-for="link in moreLinks" :key="link.to">
-									<NuxtLink :to="link.to" activeClass="text-pimper">
+									<NuxtLink
+										:to="link.to"
+										activeClass="text-pimper"
+										@click="trackMenuClick(link.label)"
+									>
 										{{ link.label }}
 									</NuxtLink>
 								</li>
@@ -49,17 +57,18 @@ import { Icon, NuxtLink } from "#components";
 import { useMediaQuery } from "@vueuse/core";
 import Container from "@/components/Container.vue";
 import MenuActions from "@/components/MenuActions.vue";
+import { AnalyticsService } from "~/src/services/AnalyticsService";
 
 defineProps<{
 	containerVariant: "home" | "blog";
 }>();
 
 const links = [
-	{ to: "/?utm_medium=main-menu", label: "Home" },
-	{ to: "/blog?utm_medium=main-menu", label: "Blog" },
-	{ to: "/tech-gems?utm_medium=main-menu", label: "Tech gems" },
-	{ to: "/certifications?utm_medium=main-menu", label: "Certifications" },
-	{ to: "/open-source?utm_medium=main-menu", label: "Open source" },
+	{ to: "/", label: "Home" },
+	{ to: "/blog", label: "Blog" },
+	{ to: "/tech-gems", label: "Tech gems" },
+	{ to: "/certifications", label: "Certifications" },
+	{ to: "/open-source", label: "Open source" },
 ];
 
 // same breakpoint as Tailwind `md`; render one set of links instead of hiding a duplicate with CSS.
@@ -70,6 +79,10 @@ const inlineCount = computed(() => (isDesktop.value ? 3 : 2));
 const inlineLinks = computed(() => links.slice(0, inlineCount.value));
 const moreLinks = computed(() => links.slice(inlineCount.value));
 const route = useRoute();
+
+function trackMenuClick(label: string) {
+	AnalyticsService.trackEvent("main menu click", { label });
+}
 const morePopover = useTemplateRef<HTMLElement>("morePopover");
 
 // popover light-dismisses on outside click / Escape; close it on navigation too

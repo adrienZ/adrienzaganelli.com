@@ -13,10 +13,7 @@
 						<h3
 							class="text-base md:text-lg font-semibold hover:underline underline-offset-2"
 						>
-							<NuxtLink
-								:to="post.path + `?utm_medium=tech-gems-index`"
-								class="block"
-							>
+							<NuxtLink :to="post.path" class="block">
 								{{ post.title.replace("Tech gems 👁️", "") }}
 							</NuxtLink>
 						</h3>
