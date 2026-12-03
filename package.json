@@ -30,7 +30,9 @@
 		"lazysizes": "^5.3.2",
 		"mitt": "^3.0.1",
 		"radix-vue": "^1.9.17",
-		"rellax": "^1.12.1"
+		"rellax": "^1.12.1",
+		"ufo": "^1.6.4",
+		"vue": "^3.5.46"
 	},
 	"devDependencies": {
 		"@golar/vue": "^0.1.11",
@@ -47,8 +49,9 @@
 		"@types/node": "^26.6.11",
 		"@types/rellax": "^1.7.8",
 		"@types/rss": "^0.0.32",
-		"@vitejs/devtools": "^0.9.1",
-		"@vitejs/devtools-kit": "^0.9.1",
+		"@vitejs/devtools": "^0.8.3",
+		"@vitejs/devtools-kit": "^0.8.3",
+		"eslint-plugin-vue": "^10.13.0",
 		"golar": "^0.1.11",
 		"husky": "^9.1.7",
 		"lint-staged": "^17.6.3",
@@ -58,7 +61,8 @@
 		"rss": "^1.2.2",
 		"sass-easing": "^1.0.3",
 		"sass-embedded": "^1.108.2",
-		"vue-tsc": "^3.3.14",
+		"tailwindcss": "^3.4.19",
+		"typescript": "~6.0.3",
 		"zod": "^4.6.7"
 	},
 	"lint-staged": {
