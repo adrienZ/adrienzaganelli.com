@@ -1,2 +1,11 @@
 strictPeerDependencies: false
 engineStrict: true
+allowBuilds:
+  "@parcel/watcher": true
+  esbuild: true
+  vue-demi: true
+permissions:
+  "@nuxtjs/sitemap":
+    skills: false
+  "@vitejs/devtools-kit":
+    skills: false
