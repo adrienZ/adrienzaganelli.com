@@ -218,7 +218,6 @@ function trackLinkClick(event: MouseEvent) {
 </script>
 
 <style lang="scss" scoped>
-@use "sass:math";
 .circle {
 	@apply rounded-full absolute;
 
@@ -229,15 +228,25 @@ function trackLinkClick(event: MouseEvent) {
 		width: 100%;
 	}
 
-	@for $i from 1 through 3 {
-		$ratio: math.div($i, 4);
-		&.size-#{$i}-4 {
-			$h: $ratio * 100%;
-			top: calc((100% - #{$h}) / 2);
-			left: calc((100% - #{$h}) / 2);
-			height: $h;
-			width: $h;
-		}
+	&.size-3-4 {
+		height: 75%;
+		width: 75%;
+		top: 12.5%;
+		left: 12.5%;
+	}
+
+	&.size-2-4 {
+		height: 50%;
+		width: 50%;
+		top: 25%;
+		left: 25%;
+	}
+
+	&.size-1-4 {
+		height: 25%;
+		width: 25%;
+		top: 37.5%;
+		left: 37.5%;
 	}
 }
 

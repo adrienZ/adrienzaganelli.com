@@ -110,8 +110,8 @@ function trackLinkClick(event: MouseEvent) {
 }
 </script>
 
-<style lang="scss" scoped>
-// nuxt target static has a lot of limitations for routing...
+<style scoped>
+/* nuxt target static has a lot of limitations for routing... */
 .page-home .c-footer li[data-type="website"] {
 	display: none;
 }

@@ -178,15 +178,15 @@ useEventListener("mouseup", () => {
 useEventListener("mousemove", handleIframes);
 </script>
 
-<style lang="scss" scoped>
+<style scoped>
 .FancyCursor {
 	z-index: 100;
+}
 
-	> * {
-		will-change: tranform;
-		transform-origin: center center;
-		// initial state
-		opacity: 0;
-	}
+.FancyCursor > * {
+	will-change: transform;
+	transform-origin: center center;
+	/* initial state */
+	opacity: 0;
 }
 </style>

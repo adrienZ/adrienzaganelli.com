@@ -1,5 +1,3 @@
-@use "sass-easing/easings" as *;
-
 .underline-effect {
 	@mixin text-line-gradient(
 		$colorSize: 8%,
@@ -35,7 +33,8 @@
 		display: inline;
 
 		&:hover {
-			animation: underline-reset 0.45s $easeInQuad both;
+			animation: underline-reset 0.45s cubic-bezier(0.55, 0.085, 0.68, 0.53)
+				both;
 		}
 	}
 }
