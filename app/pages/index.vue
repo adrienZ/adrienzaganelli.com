@@ -42,7 +42,6 @@ useHead({
 	],
 });
 
-// heatmaps: also switch them on in Umami, Websites → Edit → Replays & Heatmaps
 const { umamiHost, umamiId } = useRuntimeConfig().public;
 if (umamiHost && umamiId) {
 	useHead({

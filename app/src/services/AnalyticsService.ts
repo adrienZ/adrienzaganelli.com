@@ -48,7 +48,6 @@ export class AnalyticsService {
 			return;
 		}
 
-		// undefined until the tracker loads, or forever if it is blocked
 		window.umami?.track(eventName, eventProperties[0] ?? {});
 	}
 }
