@@ -51,7 +51,7 @@ const props = defineProps({
 	},
 });
 
-const postUrl = computed(() => props.post.path + "?utm_medium=blog-index");
+const postUrl = computed(() => props.post.path);
 const date = computed(() =>
 	new Date(props.post.date).toLocaleDateString(undefined, {
 		day: "numeric",

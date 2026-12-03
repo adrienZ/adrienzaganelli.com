@@ -5,6 +5,9 @@ interface IAnalyticsEvents {
 	"project live url click": {
 		projectName: string;
 	};
+	"main menu click": {
+		label: string;
+	};
 	"homepage link click": {
 		url: string;
 	};
@@ -18,19 +21,16 @@ interface IAnalyticsEvents {
 		projectName: string;
 		isVisual: boolean;
 	};
-	"showcase project selection": string;
+	"Rich link clicked": {
+		href: string;
+		fromCard: boolean;
+	};
+	"showcase project selection": {
+		projectName: string;
+	};
 	"toogle dark mode": undefined;
 	"rss feed clicked": undefined;
 	[key: `homepage contact:${string}`]: undefined;
-}
-
-function isNuxt() {
-	try {
-		useNuxtApp();
-		return true;
-	} catch {
-		console.log("warn no vue instance, skip tracking");
-	}
 }
 
 // eslint-disable-next-line @typescript-eslint/no-extraneous-class
@@ -44,8 +44,10 @@ export class AnalyticsService {
 			? [undefined?]
 			: [IAnalyticsEvents[EventName]]
 	): void {
-		if (isNuxt()) {
-			umTrackEvent(eventName, eventProperties[0]);
+		if (import.meta.server) {
+			return;
 		}
+
+		window.umami?.track(eventName, eventProperties[0] ?? {});
 	}
 }

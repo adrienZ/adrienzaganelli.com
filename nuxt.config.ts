@@ -8,6 +8,10 @@ export default defineNuxtConfig({
 	runtimeConfig: {
 		// optional, raises GitHub API rate limits for /api/prerender/contributions
 		githubToken: "",
+		public: {
+			umamiHost: "",
+			umamiId: "",
+		},
 	},
 
 	site: {
@@ -50,7 +54,6 @@ export default defineNuxtConfig({
 		"@nuxt/icon", // weird but needed for devtools to work
 		"@nuxt/devtools",
 		"@nuxt/scripts",
-		"nuxt-umami",
 		"@nuxt/eslint",
 	],
 

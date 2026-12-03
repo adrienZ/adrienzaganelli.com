@@ -11,9 +11,9 @@
 		<a
 			v-if="data && data.title"
 			:href="href"
-			@click="track(true)"
 			class="block max-w-[30rem]"
 			data-linkz-ai-ignore
+			@click="track(true)"
 		>
 			<VisuallyHidden>{{ title }}</VisuallyHidden>
 			<AspectRatio
@@ -47,6 +47,7 @@
 <script setup lang="ts">
 import { NuxtImg } from "#components";
 import { AspectRatio, VisuallyHidden } from "radix-vue";
+import { AnalyticsService } from "~/src/services/AnalyticsService";
 
 const props = withDefaults(
 	defineProps<{
@@ -83,7 +84,7 @@ const { data } = await useAsyncData(prerenderKey, () =>
 );
 
 function track(fromCard: boolean) {
-	umTrackEvent("Rich link clicked", {
+	AnalyticsService.trackEvent("Rich link clicked", {
 		href: props.href,
 		fromCard,
 	});

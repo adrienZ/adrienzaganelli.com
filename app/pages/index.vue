@@ -42,6 +42,19 @@ useHead({
 	],
 });
 
+const { umamiHost, umamiId } = useRuntimeConfig().public;
+if (umamiHost && umamiId) {
+	useHead({
+		script: [
+			{
+				src: new URL("/recorder.js", umamiHost).href,
+				defer: true,
+				"data-website-id": umamiId,
+			},
+		],
+	});
+}
+
 definePageMeta({
 	layout: "folio",
 });

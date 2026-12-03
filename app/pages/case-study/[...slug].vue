@@ -85,7 +85,7 @@
 				:mediaUrl="nextProject.cover.src"
 				:title="nextProject.title"
 				:summary="nextProject.summary"
-				:url="`${nextProject.path}?utm_medium=next-project`"
+				:url="nextProject.path"
 				@apply="trackNextProject(projectTitle, nextProject.title)"
 			/>
 			<cFooter class="sm:mt-16 mt-10" />
