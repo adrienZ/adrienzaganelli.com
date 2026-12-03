@@ -48,9 +48,7 @@ export class AnalyticsService {
 			return;
 		}
 
-		// window.umami is typed by @nuxt/scripts, but it stays undefined
-		// until the tracker from app/plugins/umami.ts loads, or forever if it is blocked
-		const umami: Window["umami"] | undefined = window.umami;
-		umami?.track(eventName, eventProperties[0] ?? {});
+		// undefined until the tracker loads, or forever if it is blocked
+		window.umami?.track(eventName, eventProperties[0] ?? {});
 	}
 }

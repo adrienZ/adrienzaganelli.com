@@ -9,7 +9,6 @@ export default defineNuxtConfig({
 		// optional, raises GitHub API rate limits for /api/prerender/contributions
 		githubToken: "",
 		public: {
-			// filled by NUXT_PUBLIC_UMAMI_HOST / NUXT_PUBLIC_UMAMI_ID, tracking is off when empty
 			umamiHost: "",
 			umamiId: "",
 		},

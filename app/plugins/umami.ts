@@ -1,6 +1,3 @@
-// Loads the official Umami tracker from the self-hosted instance.
-// Rendered into the prerendered HTML so the first page view is tracked without hydration.
-// Options: https://umami.is/docs/tracker-configuration
 export default defineNuxtPlugin(() => {
 	const { umamiHost, umamiId } = useRuntimeConfig().public;
 
@@ -10,13 +7,6 @@ export default defineNuxtPlugin(() => {
 
 	useHead({
 		script: [
-			...(import.meta.dev
-				? [
-						{
-							innerHTML: `window.umamiConfig = { beforeSend: (type, payload) => { console.debug("[umami]", type, payload); } };`,
-						},
-					]
-				: []),
 			{
 				src: new URL("/script.js", umamiHost).href,
 				defer: true,
