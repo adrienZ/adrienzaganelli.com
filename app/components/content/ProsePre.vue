@@ -31,7 +31,7 @@ const isMultiline = computed(
 );
 </script>
 
-<style lang="scss" scoped>
+<style scoped>
 .shiki {
 	background: #1e1e1e;
 }
@@ -44,7 +44,7 @@ const isMultiline = computed(
 	z-index: 1;
 	@apply text-xs;
 
-	// icon
+	/* icon */
 	background-image: url(~/assets/img/file-icon-dark.svg);
 	padding: 0 8px 0 20px;
 	background-repeat: no-repeat;

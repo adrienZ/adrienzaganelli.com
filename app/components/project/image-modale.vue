@@ -97,7 +97,7 @@ function close() {
 	</div>
 </template>
 
-<style lang="scss" scoped>
+<style scoped>
 .image-modale {
 	cursor: zoom-out;
 }

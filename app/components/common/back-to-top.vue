@@ -63,7 +63,7 @@ export default {
 };
 </script>
 
-<style lang="scss" scoped>
+<style scoped>
 .c-back-to-top {
 	transition: opacity 0.15s ease-out;
 	outline-color: theme("colors.pimper");
