@@ -7,6 +7,13 @@ export default defineNuxtPlugin(() => {
 
 	useHead({
 		script: [
+			...(import.meta.dev
+				? [
+						{
+							innerHTML: `window.umamiConfig = { beforeSend: (type, payload) => { console.debug("[umami]", type, payload); } };`,
+						},
+					]
+				: []),
 			{
 				src: new URL("/script.js", umamiHost).href,
 				defer: true,
