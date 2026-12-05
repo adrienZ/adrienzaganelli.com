@@ -1,7 +1,10 @@
 engineStrict: true
 allowBuilds:
   "@parcel/watcher": true
+  # optional native crypto speedups for ssh2 (deploy scripts), not needed
+  cpu-features: false
   esbuild: true
+  ssh2: false
   vue-demi: true
 permissions:
   "@nuxtjs/sitemap":

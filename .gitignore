@@ -112,6 +112,10 @@ logs
 .env
 .env.*
 !.env.example
+!.env.deploy.example
+
+# SFTP deploy backups (scripts/deploy)
+/.deploy-backups
 /test-results/
 /playwright-report/
 /blob-report/
