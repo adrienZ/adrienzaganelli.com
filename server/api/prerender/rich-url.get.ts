@@ -1,11 +1,12 @@
 import getLinkPreview from "@nzambello/link-previewer";
-import { createError, getQuery } from "h3";
 import { defineCachedEventHandler } from "nitropack/runtime";
+import { createError } from "nuxt/server";
+import { getQuery } from "ufo";
 
 // cache url to speed up build and avoid spam of sources
 export default defineCachedEventHandler(
 	async (event) => {
-		const query = getQuery(event);
+		const query = getQuery(event.path);
 
 		if (!query.url) {
 			throw createError({
