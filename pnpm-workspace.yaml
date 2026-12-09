@@ -12,3 +12,7 @@ overrides:
   # tar <8.0.2 has open advisories (symlink escapes, extraction hangs). Only
   # @mapbox/node-pre-gyp (via @vercel/nft) pulls it in and still pins ^7.
   "@mapbox/node-pre-gyp>tar": ^8.0.2
+  # minimatch 10.x has ReDoS / escape() advisories fixed only in >=11.0.8.
+  # readdir-glob 3 (archiver via nitropack) asks for ^10 but only uses the
+  # Minimatch class, which v11 keeps.
+  "readdir-glob>minimatch": ^11.0.8
