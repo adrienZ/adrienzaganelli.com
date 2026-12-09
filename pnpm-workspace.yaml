@@ -8,3 +8,7 @@ permissions:
     skills: false
   "@vitejs/devtools-kit":
     skills: false
+overrides:
+  # tar <8.0.2 has open advisories (symlink escapes, extraction hangs). Only
+  # @mapbox/node-pre-gyp (via @vercel/nft) pulls it in and still pins ^7.
+  "@mapbox/node-pre-gyp>tar": ^8.0.2
