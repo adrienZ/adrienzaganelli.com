@@ -12,3 +12,6 @@ overrides:
   # tar <8.0.2 has open advisories (symlink escapes, extraction hangs). Only
   # @mapbox/node-pre-gyp (via @vercel/nft) pulls it in and still pins ^7.
   "@mapbox/node-pre-gyp>tar": ^8.0.2
+  # ws <8.23.0 has a pong-flood memory-exhaustion advisory. engine.io-client
+  # (socket.io-client via @nuxt/content) still pins ws ~8.21.0.
+  "engine.io-client>ws": ^8.23.0
