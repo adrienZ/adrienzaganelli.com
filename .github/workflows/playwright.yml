@@ -17,8 +17,20 @@ jobs:
           cache: "pnpm"
       - name: Install dependencies
         run: pnpm install
+      - name: Get Playwright version
+        id: playwright
+        run: node -p '"version=" + require("@playwright/test/package.json").version' >> "$GITHUB_OUTPUT"
+      - name: Cache Playwright browsers
+        id: playwright-browser
+        uses: actions/cache@v6.1.0
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-chromium-headless-shell-${{ runner.os }}-${{ runner.arch }}-${{ steps.playwright.outputs.version }}
+      # No --with-deps: ubuntu-latest already has the system libraries headless
+      # Chromium needs, and skipping apt saves time on every run.
       - name: Install Playwright Browsers
-        run: pnpm exec playwright install --with-deps chromium
+        if: steps.playwright-browser.outputs.cache-hit != 'true'
+        run: pnpm exec playwright install chromium-headless-shell
       - name: Run Playwright tests
         run: pnpm test
       - uses: actions/upload-artifact@v4
