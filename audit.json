@@ -6,8 +6,8 @@
 					"version": "2.88.2",
 					"paths": [
 						".>grabity>jsdom>request",
-						".>grabity>jsdom>request-promise-native>request",
-						".>grabity>jsdom>request-promise-native>request-promise-core>request"
+						".>grabity>jsdom>request-promise-native>request-promise-core>request",
+						".>grabity>jsdom>request-promise-native>request"
 					],
 					"dev": false,
 					"optional": false,
@@ -31,9 +31,9 @@
 					"version": "2.5.0",
 					"paths": [
 						".>grabity>jsdom>request>tough-cookie",
-						".>grabity>jsdom>request-promise-native>request>tough-cookie",
 						".>grabity>jsdom>request-promise-native>request-promise-core>request>tough-cookie",
 						".>grabity>jsdom>request-promise-native>tough-cookie",
+						".>grabity>jsdom>request-promise-native>request>tough-cookie",
 						".>grabity>jsdom>tough-cookie"
 					],
 					"dev": false,
@@ -57,8 +57,8 @@
 					"version": "2.3.3",
 					"paths": [
 						".>grabity>jsdom>request>form-data",
-						".>grabity>jsdom>request-promise-native>request>form-data",
-						".>grabity>jsdom>request-promise-native>request-promise-core>request>form-data"
+						".>grabity>jsdom>request-promise-native>request-promise-core>request>form-data",
+						".>grabity>jsdom>request-promise-native>request>form-data"
 					],
 					"dev": false,
 					"optional": false,
@@ -81,8 +81,8 @@
 					"version": "6.5.5",
 					"paths": [
 						".>grabity>jsdom>request>qs",
-						".>grabity>jsdom>request-promise-native>request>qs",
-						".>grabity>jsdom>request-promise-native>request-promise-core>request>qs"
+						".>grabity>jsdom>request-promise-native>request-promise-core>request>qs",
+						".>grabity>jsdom>request-promise-native>request>qs"
 					],
 					"dev": false,
 					"optional": false,
@@ -105,8 +105,8 @@
 					"version": "3.4.0",
 					"paths": [
 						".>grabity>jsdom>request>uuid",
-						".>grabity>jsdom>request-promise-native>request>uuid",
-						".>grabity>jsdom>request-promise-native>request-promise-core>request>uuid"
+						".>grabity>jsdom>request-promise-native>request-promise-core>request>uuid",
+						".>grabity>jsdom>request-promise-native>request>uuid"
 					],
 					"dev": false,
 					"optional": false,
@@ -129,8 +129,8 @@
 					"version": "2.3.3",
 					"paths": [
 						".>grabity>jsdom>request>form-data",
-						".>grabity>jsdom>request-promise-native>request>form-data",
-						".>grabity>jsdom>request-promise-native>request-promise-core>request>form-data"
+						".>grabity>jsdom>request-promise-native>request-promise-core>request>form-data",
+						".>grabity>jsdom>request-promise-native>request>form-data"
 					],
 					"dev": false,
 					"optional": false,
@@ -153,8 +153,8 @@
 					"version": "6.5.5",
 					"paths": [
 						".>grabity>jsdom>request>qs",
-						".>grabity>jsdom>request-promise-native>request>qs",
-						".>grabity>jsdom>request-promise-native>request-promise-core>request>qs"
+						".>grabity>jsdom>request-promise-native>request-promise-core>request>qs",
+						".>grabity>jsdom>request-promise-native>request>qs"
 					],
 					"dev": false,
 					"optional": false,
@@ -199,30 +199,30 @@
 				{
 					"version": "10.2.6",
 					"paths": [
-						".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
+						".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch"
 					],
 					"dev": true,
 					"optional": false,
@@ -239,55 +239,35 @@
 			"github_advisory_id": "GHSA-g3hv-75wg-m249",
 			"url": "https://github.com/advisories/GHSA-g3hv-75wg-m249"
 		},
-		"1251030": {
-			"findings": [
-				{
-					"version": "8.21.3",
-					"paths": [".>@nuxt/content>socket.io-client>engine.io-client>ws"],
-					"dev": true,
-					"optional": false,
-					"bundled": false
-				}
-			],
-			"id": 1251030,
-			"title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
-			"module_name": "ws",
-			"vulnerable_versions": ">=8.0.0 <8.23.0",
-			"patched_versions": ">=8.23.0",
-			"severity": "high",
-			"cwe": "CWE-400, CWE-770",
-			"github_advisory_id": "GHSA-37g9-w4hg-h9qr",
-			"url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
-		},
 		"1251034": {
 			"findings": [
 				{
 					"version": "10.2.6",
 					"paths": [
-						".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
 						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
 						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-						".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
+						".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch"
 					],
 					"dev": true,
 					"optional": false,
@@ -332,7 +312,7 @@
 			"info": 0,
 			"low": 0,
 			"moderate": 8,
-			"high": 3,
+			"high": 2,
 			"critical": 1
 		},
 		"dependencies": 277,
