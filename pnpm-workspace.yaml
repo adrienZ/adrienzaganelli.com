@@ -12,3 +12,8 @@ overrides:
   # tar <8.0.2 has open advisories (symlink escapes, extraction hangs). Only
   # @mapbox/node-pre-gyp (via @vercel/nft) pulls it in and still pins ^7.
   "@mapbox/node-pre-gyp>tar": ^8.0.2
+  # glob <=14.0.5 silently ignores absolute `ignore` patterns when `root` is
+  # set. replace-in-file 6 (tailwind-config-viewer via @nuxtjs/tailwindcss)
+  # pins glob ^7; the only caller, tailwind-config-viewer's export, uses
+  # replace.sync, and glob 14 still provides glob.sync.
+  "replace-in-file>glob": ^14.0.6

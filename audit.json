@@ -30,19 +30,16 @@
           "paths": [
             ".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
@@ -51,7 +48,10 @@
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
+            ".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+            ".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
           ],
           "dev": true,
           "optional": false,
@@ -97,19 +97,16 @@
           "paths": [
             ".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
@@ -118,7 +115,10 @@
             ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
             ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
+            ".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+            ".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
           ],
           "dev": true,
           "optional": false,
@@ -134,41 +134,19 @@
       "cwe": "CWE-116",
       "github_advisory_id": "GHSA-c859-jr93-m5j4",
       "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4"
-    },
-    "1251594": {
-      "findings": [
-        {
-          "version": "7.2.3",
-          "paths": [
-            ".>@nuxtjs/tailwindcss>tailwind-config-viewer>replace-in-file>glob"
-          ],
-          "dev": true,
-          "optional": false,
-          "bundled": false
-        }
-      ],
-      "id": 1251594,
-      "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
-      "module_name": "glob",
-      "vulnerable_versions": "<=14.0.5",
-      "patched_versions": ">=14.0.6",
-      "severity": "moderate",
-      "cwe": "CWE-20, CWE-693",
-      "github_advisory_id": "GHSA-c6wh-w8c3-cv3g",
-      "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g"
     }
   },
   "metadata": {
     "vulnerabilities": {
       "info": 0,
       "low": 0,
-      "moderate": 3,
+      "moderate": 2,
       "high": 2,
       "critical": 0
     },
     "dependencies": 189,
-    "devDependencies": 1092,
+    "devDependencies": 1085,
     "optionalDependencies": 270,
-    "totalDependencies": 1412
+    "totalDependencies": 1405
   }
 }
