@@ -12,3 +12,8 @@ overrides:
   # tar <8.0.2 has open advisories (symlink escapes, extraction hangs). Only
   # @mapbox/node-pre-gyp (via @vercel/nft) pulls it in and still pins ^7.
   "@mapbox/node-pre-gyp>tar": ^8.0.2
+  # zod <4.6.6 has a memory-exhaustion advisory with no zod 3 fix. @nuxt/content
+  # still asks for zod ^3.25.76 (only for its own internals and the zod 3 schema
+  # path); our collections use zod 4, so give it the same zod 4 as the project.
+  "@nuxt/content>zod": ^4.6.7
+  "zod-to-json-schema>zod": ^4.6.7
