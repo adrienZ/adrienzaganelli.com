@@ -6,10 +6,7 @@ const config: KnipConfig = {
 	entry: [
 		// Nuxt Content renders these from markdown, so nothing imports them.
 		"app/components/content/**/*.vue!",
-		// Loaded by @nuxtjs/tailwindcss through `tailwindcss.configPath` in nuxt.config.ts.
-		"app/config/tailwind.config.ts!",
-		"content.config.ts!",
-		"golar.config.mts",
+		"**/*.config.{ts,mts}",
 	],
 	ignore: [
 		// Dev helper, dropped into a page by hand to tweak the theme colors.
