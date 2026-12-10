@@ -8,11 +8,6 @@ const config: KnipConfig = {
 		"app/components/content/**/*.vue!",
 		"**/*.config.{ts,mts}",
 	],
-	ignoreDependencies: [
-		// Peer dependencies of vite-plugin-vue-devtools and @unhead/bundler, pulled in by @nuxt/devtools.
-		"@vitejs/devtools",
-		"@vitejs/devtools-kit",
-	],
 	ignoreIssues: {
 		// `nitropack/runtime` comes from a Nuxt alias that knip only reads outside --production;
 		// nuxt/server has no cached handlers to import instead.

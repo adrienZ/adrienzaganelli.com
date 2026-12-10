@@ -49,8 +49,6 @@
 		"@types/node": "^26.6.11",
 		"@types/rellax": "^1.7.8",
 		"@types/rss": "^0.0.32",
-		"@vitejs/devtools": "^0.8.3",
-		"@vitejs/devtools-kit": "^0.8.3",
 		"eslint": "^10.16.0",
 		"eslint-plugin-vue": "^10.13.0",
 		"golar": "^0.1.11",
