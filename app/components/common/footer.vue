@@ -83,13 +83,18 @@
 			</div>
 			<!-- End Logo footer -->
 		</div>
+
+		<DevOnly>
+			<ColorSchema />
+		</DevOnly>
 	</footer>
 </template>
 
 <script setup lang="ts">
 import BrandedDivider from "@/components/BrandedDivider.vue";
 import cExternal from "@/components/common/external.vue";
-import { NuxtLink } from "#components";
+import ColorSchema from "@/components/dev/ColorSchema.vue";
+import { DevOnly, NuxtLink } from "#components";
 import { AnalyticsService } from "~/src/services/AnalyticsService";
 
 withDefaults(
