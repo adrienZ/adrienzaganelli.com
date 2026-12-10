@@ -8,11 +8,6 @@ const config: KnipConfig = {
 		"app/components/content/**/*.vue!",
 		"**/*.config.{ts,mts}",
 	],
-	ignoreIssues: {
-		// `nitropack/runtime` comes from a Nuxt alias that knip only reads outside --production;
-		// nuxt/server has no cached handlers to import instead.
-		"server/api/prerender/*.ts": ["unlisted"],
-	},
 };
 
 export default config;

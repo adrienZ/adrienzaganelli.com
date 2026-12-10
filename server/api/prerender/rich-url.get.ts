@@ -1,14 +1,13 @@
 import getLinkPreview from "@nzambello/link-previewer";
-import { defineCachedEventHandler } from "nitropack/runtime";
+import { defineCachedHandler } from "nitro/cache";
 import { createError } from "nuxt/server";
-import { getQuery } from "ufo";
 
 // cache url to speed up build and avoid spam of sources
-export default defineCachedEventHandler(
+export default defineCachedHandler(
 	async (event) => {
-		const query = getQuery(event.path);
+		const url = event.url.searchParams.get("url");
 
-		if (!query.url) {
+		if (!url) {
 			throw createError({
 				statusCode: 403,
 			});
@@ -16,7 +15,6 @@ export default defineCachedEventHandler(
 
 		// @ts-expect-error no idea why import is global
 		const parse: typeof getLinkPreview = getLinkPreview.default;
-		const url = query.url.toString();
 
 		try {
 			return await parse(url, {
@@ -30,6 +28,8 @@ export default defineCachedEventHandler(
 	{
 		maxAge: 60 * 60 * 24 * 7 * 8 /* 8 weeks */,
 		name: "rich-links",
+		// Nitro v3 strips query params from cached handlers unless they are allowed
+		allowQuery: ["url"],
 		shouldBypassCache: () => false,
 	},
 );

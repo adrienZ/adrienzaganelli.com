@@ -1,5 +1,5 @@
 // nuxt/server has no cache helpers yet
-import { defineCachedFunction } from "nitropack/runtime";
+import { defineCachedFunction } from "nitro/cache";
 import { defineEventHandler, useRuntimeConfig } from "nuxt/server";
 import { MIN_STARS, type Contribution } from "#shared/contributions";
 

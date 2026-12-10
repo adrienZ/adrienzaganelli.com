@@ -63,10 +63,6 @@ export default defineNuxtConfig({
 			// weird bugi need to include root path for the crawler
 			routes: ["/", "/feed.xml"],
 		},
-		// just for netlify
-		future: {
-			nativeSWR: true,
-		},
 	},
 
 	css: ["~/assets/css/tailwind.css", "~/assets/scss/main.scss"],
