@@ -7,6 +7,7 @@
 		>
 			<cExternal
 				:href="cert.url"
+				data-linkz-ai-ignore
 				class="ticket group flex items-center gap-4 rounded-md border border-black border-opacity-25 px-4 py-3"
 				@click="track(cert)"
 			>
