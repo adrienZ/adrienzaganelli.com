@@ -215,6 +215,9 @@ importers:
       nitro:
         specifier: 3.0.261103-rc
         version: 3.0.261103-rc
+      ofetch:
+        specifier: ^1.5.1
+        version: 1.5.1
       radix-vue:
         specifier: ^1.9.17
         version: 1.9.17(vue@3.5.46(typescript@6.0.3))
