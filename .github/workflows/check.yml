@@ -1,0 +1,23 @@
+name: Check
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+permissions:
+  contents: read
+jobs:
+  knip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: "pnpm"
+      # postinstall runs `nuxt prepare`, which writes the .nuxt config knip reads
+      - name: Install dependencies
+        run: pnpm install
+      - name: Find unused files, dependencies and exports
+        run: pnpm knip

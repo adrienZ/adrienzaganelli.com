@@ -1,174 +1,241 @@
 {
-  "advisories": {
-    "1243066": {
-      "findings": [
-        {
-          "version": "3.25.76",
-          "paths": [
-            ".>@nuxt/content>zod-to-json-schema>zod",
-            ".>@nuxt/content>zod"
-          ],
-          "dev": true,
-          "optional": false,
-          "bundled": false
-        }
-      ],
-      "id": 1243066,
-      "title": "Zod can exhaust memory while validating oversized constrained collections",
-      "module_name": "zod",
-      "vulnerable_versions": "<4.6.6",
-      "patched_versions": ">=4.6.6",
-      "severity": "high",
-      "cwe": "CWE-770",
-      "github_advisory_id": "GHSA-mrhx-c7xc-m3w5",
-      "url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5"
-    },
-    "1244623": {
-      "findings": [
-        {
-          "version": "10.2.6",
-          "paths": [
-            ".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
-          ],
-          "dev": true,
-          "optional": false,
-          "bundled": false
-        }
-      ],
-      "id": 1244623,
-      "title": "minimatch has potential denial of service via globparts amplification",
-      "module_name": "minimatch",
-      "vulnerable_versions": ">=7.0.0 <11.0.1",
-      "patched_versions": ">=11.0.1",
-      "severity": "moderate",
-      "cwe": "CWE-405",
-      "github_advisory_id": "GHSA-g3hv-75wg-m249",
-      "url": "https://github.com/advisories/GHSA-g3hv-75wg-m249"
-    },
-    "1251030": {
-      "findings": [
-        {
-          "version": "8.21.3",
-          "paths": [
-            ".>@nuxt/content>socket.io-client>engine.io-client>ws"
-          ],
-          "dev": true,
-          "optional": false,
-          "bundled": false
-        }
-      ],
-      "id": 1251030,
-      "title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
-      "module_name": "ws",
-      "vulnerable_versions": ">=8.0.0 <8.23.0",
-      "patched_versions": ">=8.23.0",
-      "severity": "high",
-      "cwe": "CWE-400, CWE-770",
-      "github_advisory_id": "GHSA-37g9-w4hg-h9qr",
-      "url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
-    },
-    "1251034": {
-      "findings": [
-        {
-          "version": "10.2.6",
-          "paths": [
-            ".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
-            ".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch"
-          ],
-          "dev": true,
-          "optional": false,
-          "bundled": false
-        }
-      ],
-      "id": 1251034,
-      "title": "minimatch: minimatch.escape() output matches more or less than the literal input",
-      "module_name": "minimatch",
-      "vulnerable_versions": ">=7.4.0 <=11.0.7",
-      "patched_versions": ">=11.0.8",
-      "severity": "moderate",
-      "cwe": "CWE-116",
-      "github_advisory_id": "GHSA-c859-jr93-m5j4",
-      "url": "https://github.com/advisories/GHSA-c859-jr93-m5j4"
-    },
-    "1251594": {
-      "findings": [
-        {
-          "version": "7.2.3",
-          "paths": [
-            ".>@nuxtjs/tailwindcss>tailwind-config-viewer>replace-in-file>glob"
-          ],
-          "dev": true,
-          "optional": false,
-          "bundled": false
-        }
-      ],
-      "id": 1251594,
-      "title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
-      "module_name": "glob",
-      "vulnerable_versions": "<=14.0.5",
-      "patched_versions": ">=14.0.6",
-      "severity": "moderate",
-      "cwe": "CWE-20, CWE-693",
-      "github_advisory_id": "GHSA-c6wh-w8c3-cv3g",
-      "url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g"
-    }
-  },
-  "metadata": {
-    "vulnerabilities": {
-      "info": 0,
-      "low": 0,
-      "moderate": 3,
-      "high": 2,
-      "critical": 0
-    },
-    "dependencies": 189,
-    "devDependencies": 1092,
-    "optionalDependencies": 270,
-    "totalDependencies": 1412
-  }
+	"advisories": {
+		"1243066": {
+			"findings": [
+				{
+					"version": "3.25.76",
+					"paths": [
+						".>@nuxt/content>zod",
+						".>@nuxt/content>zod-to-json-schema>zod"
+					],
+					"dev": true,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1243066,
+			"title": "Zod can exhaust memory while validating oversized constrained collections",
+			"module_name": "zod",
+			"vulnerable_versions": "<4.6.6",
+			"patched_versions": ">=4.6.6",
+			"severity": "high",
+			"cwe": "CWE-770",
+			"github_advisory_id": "GHSA-mrhx-c7xc-m3w5",
+			"url": "https://github.com/advisories/GHSA-mrhx-c7xc-m3w5"
+		},
+		"1244623": {
+			"findings": [
+				{
+					"version": "10.2.6",
+					"paths": [
+						".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch"
+					],
+					"dev": true,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1244623,
+			"title": "minimatch has potential denial of service via globparts amplification",
+			"module_name": "minimatch",
+			"vulnerable_versions": ">=7.0.0 <11.0.1",
+			"patched_versions": ">=11.0.1",
+			"severity": "moderate",
+			"cwe": "CWE-405",
+			"github_advisory_id": "GHSA-g3hv-75wg-m249",
+			"url": "https://github.com/advisories/GHSA-g3hv-75wg-m249"
+		},
+		"1251030": {
+			"findings": [
+				{
+					"version": "8.21.3",
+					"paths": [".>@nuxt/content>socket.io-client>engine.io-client>ws"],
+					"dev": true,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1251030,
+			"title": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+			"module_name": "ws",
+			"vulnerable_versions": ">=8.0.0 <8.23.0",
+			"patched_versions": ">=8.23.0",
+			"severity": "high",
+			"cwe": "CWE-400, CWE-770",
+			"github_advisory_id": "GHSA-37g9-w4hg-h9qr",
+			"url": "https://github.com/advisories/GHSA-37g9-w4hg-h9qr"
+		},
+		"1251034": {
+			"findings": [
+				{
+					"version": "10.2.6",
+					"paths": [
+						".>@nuxt/icon>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxtseo-shared>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt-site-config>nuxtseo-shared>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxtjs/sitemap>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/scripts>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/nitro-server>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>@nuxt/devtools-kit>nitropack>archiver>readdir-glob>minimatch",
+						".>nuxt>@nuxt/devtools-onboard>@nuxt/devtools>nitropack>archiver>readdir-glob>minimatch"
+					],
+					"dev": true,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1251034,
+			"title": "minimatch: minimatch.escape() output matches more or less than the literal input",
+			"module_name": "minimatch",
+			"vulnerable_versions": ">=7.4.0 <=11.0.7",
+			"patched_versions": ">=11.0.8",
+			"severity": "moderate",
+			"cwe": "CWE-116",
+			"github_advisory_id": "GHSA-c859-jr93-m5j4",
+			"url": "https://github.com/advisories/GHSA-c859-jr93-m5j4"
+		},
+		"1251594": {
+			"findings": [
+				{
+					"version": "7.2.3",
+					"paths": [
+						".>@nuxtjs/tailwindcss>tailwind-config-viewer>replace-in-file>glob"
+					],
+					"dev": true,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1251594,
+			"title": "Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces",
+			"module_name": "glob",
+			"vulnerable_versions": "<=14.0.5",
+			"patched_versions": ">=14.0.6",
+			"severity": "moderate",
+			"cwe": "CWE-20, CWE-693",
+			"github_advisory_id": "GHSA-c6wh-w8c3-cv3g",
+			"url": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g"
+		},
+		"1252497": {
+			"findings": [
+				{
+					"version": "6.2.2",
+					"paths": [
+						".>@nzambello/link-previewer>cheerio>cheerio-select>css-select>css-what",
+						".>@nzambello/link-previewer>cheerio>cheerio-select>css-what"
+					],
+					"dev": false,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1252497,
+			"title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+			"module_name": "css-what",
+			"vulnerable_versions": ">=3.0.0 <8.1.0",
+			"patched_versions": ">=8.1.0",
+			"severity": "moderate",
+			"cwe": "CWE-116",
+			"github_advisory_id": "GHSA-4x64-245j-54h4",
+			"url": "https://github.com/advisories/GHSA-4x64-245j-54h4"
+		},
+		"1252498": {
+			"findings": [
+				{
+					"version": "6.2.2",
+					"paths": [
+						".>@nzambello/link-previewer>cheerio>cheerio-select>css-select>css-what",
+						".>@nzambello/link-previewer>cheerio>cheerio-select>css-what"
+					],
+					"dev": false,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1252498,
+			"title": "css-what: Deeply nested selectors overflow the parser call stack",
+			"module_name": "css-what",
+			"vulnerable_versions": ">=2.0.0 <8.1.0",
+			"patched_versions": ">=8.1.0",
+			"severity": "moderate",
+			"cwe": "CWE-674",
+			"github_advisory_id": "GHSA-2xp8-p559-r942",
+			"url": "https://github.com/advisories/GHSA-2xp8-p559-r942"
+		},
+		"1252499": {
+			"findings": [
+				{
+					"version": "6.2.2",
+					"paths": [
+						".>@nzambello/link-previewer>cheerio>cheerio-select>css-select>css-what",
+						".>@nzambello/link-previewer>cheerio>cheerio-select>css-what"
+					],
+					"dev": false,
+					"optional": false,
+					"bundled": false
+				}
+			],
+			"id": 1252499,
+			"title": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+			"module_name": "css-what",
+			"vulnerable_versions": ">=3.0.0 <8.1.0",
+			"patched_versions": ">=8.1.0",
+			"severity": "moderate",
+			"cwe": "CWE-674",
+			"github_advisory_id": "GHSA-9j36-46c5-8qff",
+			"url": "https://github.com/advisories/GHSA-9j36-46c5-8qff"
+		}
+	},
+	"metadata": {
+		"vulnerabilities": {
+			"info": 0,
+			"low": 0,
+			"moderate": 6,
+			"high": 2,
+			"critical": 0
+		},
+		"dependencies": 205,
+		"devDependencies": 1129,
+		"optionalDependencies": 311,
+		"totalDependencies": 1465
+	}
 }
