@@ -28,7 +28,6 @@ export default defineCachedHandler(
 	{
 		maxAge: 60 * 60 * 24 * 7 * 8 /* 8 weeks */,
 		name: "rich-links",
-		// Nitro v3 strips query params from cached handlers unless they are allowed
 		allowQuery: ["url"],
 		shouldBypassCache: () => false,
 	},
